@@ -1,0 +1,12 @@
+body {
+
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    background-color: rgb(255, 218, 196);
+    font-size: m;
+}
+img{
+    width: 800px;
+    height: 500px;
+    border-radius: 80%;
+}
